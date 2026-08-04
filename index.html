@@ -111,6 +111,7 @@
   .fs-btn:hover { background: var(--teal-soft); color: var(--teal); }
 
   @media print {
+    @page { size: 10in 5.625in; margin: 0; }
     body { overflow: visible; background: #fff; display: block; }
     .deck { width: 100vw; height: 100vh; box-shadow: none; }
     .slide { position: relative; display: flex !important; opacity: 1 !important; width: 100vw; height: 100vh; page-break-after: always; }
